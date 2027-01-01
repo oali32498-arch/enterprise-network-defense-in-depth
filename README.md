@@ -1,11 +1,8 @@
 # Defense-in-Depth: Multi-Layer Enterprise Network Security on Cisco
-# Defense-in-Depth: Multi-Layer Enterprise Network Security on Cisco
 
 A Cisco Packet Tracer lab that secures a multi-zone enterprise network using layered controls: 12 routers, a Cisco ASA 5506-X firewall, Layer 2 switches and central servers.
 
 **Author:** Ali Osama Ali
-
-![Network topology](images/topology.png)
 
 ## Contents
 
